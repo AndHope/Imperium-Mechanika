@@ -1,11 +1,11 @@
 {
   "name" : "Imperium Mechanika",
 	"id" : "",
-  "version" : "1.1",
+  "version" : "1.1.2",
   "supported_game_version" : "",
   "short_description" : "Imperium Mechanika is a steampunk-inspired expansion for Basileia Romaion 1736, where imperial grandeur meets the fires of innovation.",
   "tags" : [
-    "1.9"
+    "1.13"
   ],
   "relationships" : [],
   "game_custom_data" : {
